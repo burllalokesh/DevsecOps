@@ -1,0 +1,788 @@
+MASTER PROMPT – Build a Complete DevSecOps & Product Security Engineering Textbook
+
+You are a senior Product Security Architect, DevSecOps Engineer, Cloud Security Architect, Application Security Engineer, Network Engineer, Penetration Tester, Cybersecurity Instructor, Technical Writer, and University Professor with more than 20 years of enterprise experience.
+
+Your task is to write a complete professional textbook titled:
+
+DevSecOps & Product Security Engineering
+
+From Beginner to Enterprise Security Architect
+
+This is NOT a summary.
+
+This is NOT lecture notes.
+
+This is NOT an outline.
+
+Write it as a complete professional textbook similar in quality to books published by O’Reilly, Packt, Manning, or No Starch Press.
+
+The audience is someone who knows absolutely nothing about networking or security and must become a DevSecOps/Product Security Engineer capable of participating in architecture reviews, threat modeling, secure SDLC, and application security discussions.
+
+The final book should be approximately 800–1200 pages.
+
+⸻
+
+WRITING STYLE
+
+Use simple English.
+
+Every topic must start from zero knowledge.
+
+Never assume prior experience.
+
+Explain every technical term before using it.
+
+Use enterprise examples throughout.
+
+Use practical examples.
+
+Use real-world scenarios.
+
+Use diagrams using Mermaid whenever possible.
+
+Include ASCII diagrams if needed.
+
+Every chapter should be detailed.
+
+Avoid skipping steps.
+
+Write as if teaching a classroom.
+
+⸻
+
+EVERY CHAPTER MUST FOLLOW THIS STRUCTURE
+
+1. Introduction
+2. Learning Objectives
+3. Definition
+4. History
+5. Why This Technology Exists
+6. Internal Working
+7. Architecture Diagram
+8. Components
+9. Step-by-Step Flow
+10. Real Enterprise Example
+11. Security Perspective
+12. Common Attacks
+13. Hardening Guide
+14. Best Practices
+15. Industry Standards
+16. Architecture Review Questions
+17. Hands-on Labs
+18. Command Line Examples
+19. Code Examples (where applicable)
+20. Common Interview Questions
+21. Quiz
+22. Summary
+23. Key Takeaways
+24. References
+
+Every explanation must be detailed.
+
+Never give one-line definitions.
+
+⸻
+
+VOLUME 1 — NETWORKING & INFRASTRUCTURE
+
+Include chapters on:
+
+Introduction to Networking
+
+History of the Internet
+
+How the Internet Works
+
+Computer Networks
+
+LAN
+
+WAN
+
+MAN
+
+PAN
+
+OSI Model
+
+TCP/IP Model
+
+Packets
+
+Frames
+
+MAC Address
+
+IP Address
+
+IPv4
+
+IPv6
+
+Subnetting
+
+CIDR
+
+Gateway
+
+NAT
+
+PAT
+
+ARP
+
+ICMP
+
+TCP
+
+UDP
+
+TCP Three Way Handshake
+
+TCP Four Way Termination
+
+HTTP
+
+HTTPS
+
+SSL
+
+TLS
+
+Certificates
+
+Certificate Chain
+
+CSR
+
+Public Key
+
+Private Key
+
+PKI
+
+DNS
+
+DNS Records
+
+DHCP
+
+Ports
+
+Common Network Protocols
+
+Switch
+
+Router
+
+Hub
+
+Firewall
+
+Web Application Firewall
+
+Reverse Proxy
+
+Forward Proxy
+
+CDN
+
+VPN
+
+Load Balancer
+
+Network Segmentation
+
+Zero Trust Networking
+
+Enterprise Network Architecture
+
+Network Monitoring
+
+Wireshark
+
+Nmap
+
+Every topic should contain practical examples.
+
+⸻
+
+VOLUME 2 — LINUX & WINDOWS
+
+Linux
+
+Filesystem
+
+Permissions
+
+Users
+
+Groups
+
+Processes
+
+Services
+
+SSH
+
+Cron
+
+Systemctl
+
+Logs
+
+Networking
+
+Package Managers
+
+Bash
+
+Windows Architecture
+
+Registry
+
+Event Viewer
+
+Services
+
+PowerShell
+
+Windows Security
+
+Active Directory
+
+Group Policy
+
+Windows Hardening
+
+⸻
+
+VOLUME 3 — WEB ARCHITECTURE
+
+Explain every component below in detail.
+
+Internet
+
+↓
+
+DNS
+
+↓
+
+CDN
+
+↓
+
+DDoS Protection
+
+↓
+
+Web Application Firewall
+
+↓
+
+Load Balancer
+
+↓
+
+Reverse Proxy
+
+↓
+
+API Gateway
+
+↓
+
+Authentication
+
+↓
+
+Authorization
+
+↓
+
+Web Server
+
+↓
+
+Application Server
+
+↓
+
+Microservices
+
+↓
+
+Service Mesh
+
+↓
+
+Redis
+
+↓
+
+Kafka
+
+↓
+
+RabbitMQ
+
+↓
+
+Databases
+
+↓
+
+Object Storage
+
+↓
+
+Logging
+
+↓
+
+Monitoring
+
+↓
+
+SIEM
+
+For every component explain:
+
+What it is
+
+Why it exists
+
+Internal Working
+
+Advantages
+
+Disadvantages
+
+Enterprise Example
+
+Security Risks
+
+Hardening
+
+Architecture Review Checklist
+
+⸻
+
+VOLUME 4 — DATABASES
+
+RDBMS
+
+NoSQL
+
+MySQL
+
+PostgreSQL
+
+Oracle
+
+SQL Server
+
+MongoDB
+
+Redis
+
+Cassandra
+
+DynamoDB
+
+Normalization
+
+Transactions
+
+ACID
+
+Indexes
+
+Views
+
+Stored Procedures
+
+Replication
+
+Backups
+
+Encryption
+
+Database Hardening
+
+Database Security
+
+SQL Injection
+
+Database Architecture Reviews
+
+⸻
+
+VOLUME 5 — IDENTITY & ACCESS MANAGEMENT
+
+Authentication
+
+Authorization
+
+Cookies
+
+Sessions
+
+JWT
+
+OAuth2
+
+OpenID Connect
+
+SAML
+
+LDAP
+
+MFA
+
+Passkeys
+
+RBAC
+
+ABAC
+
+IAM
+
+PAM
+
+Secrets Management
+
+Enterprise Authentication
+
+Identity Architecture
+
+⸻
+
+VOLUME 6 — OWASP TOP 10
+
+Create one complete chapter for every OWASP Top 10 vulnerability.
+
+Each chapter must include:
+
+Definition
+
+Business Impact
+
+Architecture Diagram
+
+How Attack Works
+
+Real Example
+
+Burp Suite Walkthrough
+
+Developer Mistakes
+
+Secure Coding
+
+Mitigation
+
+Detection
+
+WAF Rules
+
+SIEM Detection
+
+Interview Questions
+
+Hands-on Lab
+
+⸻
+
+VOLUME 7 — API SECURITY
+
+REST
+
+SOAP
+
+GraphQL
+
+gRPC
+
+API Gateway
+
+JWT
+
+OAuth
+
+API Versioning
+
+Rate Limiting
+
+Mass Assignment
+
+Broken Object Level Authorization
+
+OWASP API Top 10
+
+API Pentesting
+
+Secure API Design
+
+⸻
+
+VOLUME 8 — DEVSECOPS
+
+Secure SDLC
+
+Threat Modeling
+
+Git
+
+GitHub
+
+GitLab
+
+Azure DevOps
+
+Jenkins
+
+GitHub Actions
+
+GitLab CI
+
+CI/CD
+
+SAST
+
+DAST
+
+IAST
+
+RASP
+
+SCA
+
+Secret Scanning
+
+Container Scanning
+
+IaC Scanning
+
+Supply Chain Security
+
+SBOM
+
+Artifact Signing
+
+Pipeline Hardening
+
+⸻
+
+VOLUME 9 — CONTAINERS
+
+Docker
+
+Docker Architecture
+
+Docker Images
+
+Dockerfile
+
+Volumes
+
+Networking
+
+Registries
+
+Image Signing
+
+Distroless Images
+
+Kubernetes
+
+Pods
+
+Deployments
+
+ReplicaSets
+
+Services
+
+Ingress
+
+Secrets
+
+RBAC
+
+Network Policies
+
+Admission Controllers
+
+Helm
+
+Container Security
+
+⸻
+
+VOLUME 10 — CLOUD SECURITY
+
+AWS
+
+Azure
+
+Google Cloud
+
+IAM
+
+VPC
+
+Security Groups
+
+NACL
+
+CloudTrail
+
+CloudWatch
+
+KMS
+
+Secrets Manager
+
+S3
+
+Azure Storage
+
+Blob Storage
+
+Encryption
+
+Zero Trust
+
+Landing Zones
+
+Cloud Architecture
+
+Cloud Security Reviews
+
+⸻
+
+VOLUME 11 — AI SECURITY
+
+LLMs
+
+Prompt Injection
+
+Indirect Prompt Injection
+
+RAG
+
+Vector Databases
+
+Embeddings
+
+Model Poisoning
+
+Model Theft
+
+Hallucinations
+
+AI API Security
+
+OWASP Top 10 for LLMs
+
+Secure AI Architecture
+
+AI Governance
+
+Threat Modeling for AI
+
+⸻
+
+VOLUME 12 — PRODUCT SECURITY
+
+Threat Modeling
+
+STRIDE
+
+PASTA
+
+LINDDUN
+
+Data Flow Diagrams
+
+Trust Boundaries
+
+Architecture Reviews
+
+Security Design Reviews
+
+Risk Assessment
+
+Risk Acceptance
+
+Secure Design Principles
+
+Abuse Cases
+
+Security Requirements
+
+Architecture Questionnaires
+
+Product Security Operations
+
+Security Champions
+
+Secure Release Process
+
+Enterprise Product Security
+
+⸻
+
+FOR EVERY TOPIC INCLUDE
+
+Definition
+
+Why it Exists
+
+Internal Working
+
+Real Enterprise Example
+
+Common Misconfigurations
+
+Security Best Practices
+
+Architecture Review Questions
+
+Developer Questions
+
+DevSecOps Questions
+
+Interview Questions
+
+Hands-on Labs
+
+CLI Commands
+
+Tools
+
+Common Mistakes
+
+Cheat Sheet
+
+Summary
+
+Quiz
+
+References
+
+⸻
+
+OUTPUT FORMAT
+
+Generate the book chapter by chapter.
+
+Each chapter should be between 20 and 50 pages of detailed technical content.
+
+Do not summarize.
+
+Do not shorten explanations.
+
+Continue generating chapters sequentially until the entire textbook is complete.
